@@ -1,0 +1,748 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+
+designed using localmaze gui creator
+]=]
+
+-- Instances: 50 | Scripts: 13 | Modules: 0 | Tags: 0
+local LMG2L = {};
+
+-- Players.asdrc750.PlayerGui.ScreenGui
+LMG2L["ScreenGui_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["ScreenGui_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2
+LMG2L["Page2_2"] = Instance.new("Frame", LMG2L["ScreenGui_1"]);
+LMG2L["Page2_2"]["Visible"] = false;
+LMG2L["Page2_2"]["BorderSizePixel"] = 0;
+LMG2L["Page2_2"]["BackgroundColor3"] = Color3.fromRGB(112, 0, 0);
+LMG2L["Page2_2"]["Size"] = UDim2.new(0, 382, 0, 198);
+LMG2L["Page2_2"]["Position"] = UDim2.new(0, 222, 0, 82);
+LMG2L["Page2_2"]["Name"] = [[Page2]];
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton7
+LMG2L["TextButton7_3"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton7_3"]["BorderSizePixel"] = 0;
+LMG2L["TextButton7_3"]["TextSize"] = 18;
+LMG2L["TextButton7_3"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton7_3"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton7_3"]["Size"] = UDim2.new(0, 90, 0, 30);
+LMG2L["TextButton7_3"]["Text"] = [[music]];
+LMG2L["TextButton7_3"]["Name"] = [[TextButton7]];
+LMG2L["TextButton7_3"]["Position"] = UDim2.new(0, 202, 0, 96);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton7.UICorner
+LMG2L["UICorner_4"] = Instance.new("UICorner", LMG2L["TextButton7_3"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton7.LocalScript
+LMG2L["LocalScript_5"] = Instance.new("LocalScript", LMG2L["TextButton7_3"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.LocalScript
+LMG2L["LocalScript_6"] = Instance.new("LocalScript", LMG2L["Page2_2"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton2
+LMG2L["TextButton2_7"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton2_7"]["BorderSizePixel"] = 0;
+LMG2L["TextButton2_7"]["TextSize"] = 24;
+LMG2L["TextButton2_7"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton2_7"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton2_7"]["Size"] = UDim2.new(0, 90, 0, 30);
+LMG2L["TextButton2_7"]["Text"] = [[decal]];
+LMG2L["TextButton2_7"]["Name"] = [[TextButton2]];
+LMG2L["TextButton2_7"]["Position"] = UDim2.new(0, 102, 0, 56);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton2.UICorner
+LMG2L["UICorner_8"] = Instance.new("UICorner", LMG2L["TextButton2_7"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton2.LocalScript
+LMG2L["LocalScript_9"] = Instance.new("LocalScript", LMG2L["TextButton2_7"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton8
+LMG2L["TextButton8_a"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton8_a"]["BorderSizePixel"] = 0;
+LMG2L["TextButton8_a"]["TextSize"] = 18;
+LMG2L["TextButton8_a"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton8_a"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton8_a"]["Size"] = UDim2.new(0, 84, 0, 30);
+LMG2L["TextButton8_a"]["Text"] = [[Particles]];
+LMG2L["TextButton8_a"]["Name"] = [[TextButton8]];
+LMG2L["TextButton8_a"]["Position"] = UDim2.new(0, 298, 0, 96);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton8.UICorner
+LMG2L["UICorner_b"] = Instance.new("UICorner", LMG2L["TextButton8_a"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton8.LocalScript
+LMG2L["LocalScript_c"] = Instance.new("LocalScript", LMG2L["TextButton8_a"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton
+LMG2L["TextButton_d"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton_d"]["BorderSizePixel"] = 0;
+LMG2L["TextButton_d"]["TextSize"] = 24;
+LMG2L["TextButton_d"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton_d"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton_d"]["Size"] = UDim2.new(0, 90, 0, 30);
+LMG2L["TextButton_d"]["Text"] = [[Skybox]];
+LMG2L["TextButton_d"]["Position"] = UDim2.new(0, 2, 0, 56);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton.UICorner
+LMG2L["UICorner_e"] = Instance.new("UICorner", LMG2L["TextButton_d"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton.LocalScript
+LMG2L["LocalScript_f"] = Instance.new("LocalScript", LMG2L["TextButton_d"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.UIStroke
+LMG2L["UIStroke_10"] = Instance.new("UIStroke", LMG2L["Page2_2"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton4
+LMG2L["TextButton4_11"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton4_11"]["BorderSizePixel"] = 0;
+LMG2L["TextButton4_11"]["TextSize"] = 18;
+LMG2L["TextButton4_11"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton4_11"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton4_11"]["Size"] = UDim2.new(0, 84, 0, 30);
+LMG2L["TextButton4_11"]["Text"] = [[MSG]];
+LMG2L["TextButton4_11"]["Name"] = [[TextButton4]];
+LMG2L["TextButton4_11"]["Position"] = UDim2.new(0, 298, 0, 56);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton4.UICorner
+LMG2L["UICorner_12"] = Instance.new("UICorner", LMG2L["TextButton4_11"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton4.LocalScript
+LMG2L["LocalScript_13"] = Instance.new("LocalScript", LMG2L["TextButton4_11"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.UICorner
+LMG2L["UICorner_14"] = Instance.new("UICorner", LMG2L["Page2_2"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton6
+LMG2L["TextButton6_15"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton6_15"]["BorderSizePixel"] = 0;
+LMG2L["TextButton6_15"]["TextSize"] = 24;
+LMG2L["TextButton6_15"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton6_15"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton6_15"]["Size"] = UDim2.new(0, 90, 0, 30);
+LMG2L["TextButton6_15"]["Text"] = [[Disco]];
+LMG2L["TextButton6_15"]["Name"] = [[TextButton6]];
+LMG2L["TextButton6_15"]["Position"] = UDim2.new(0, 102, 0, 96);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton6.UICorner
+LMG2L["UICorner_16"] = Instance.new("UICorner", LMG2L["TextButton6_15"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton6.LocalScript
+LMG2L["LocalScript_17"] = Instance.new("LocalScript", LMG2L["TextButton6_15"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton5
+LMG2L["TextButton5_18"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton5_18"]["BorderSizePixel"] = 0;
+LMG2L["TextButton5_18"]["TextSize"] = 24;
+LMG2L["TextButton5_18"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton5_18"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton5_18"]["Size"] = UDim2.new(0, 90, 0, 30);
+LMG2L["TextButton5_18"]["Text"] = [[hint]];
+LMG2L["TextButton5_18"]["Name"] = [[TextButton5]];
+LMG2L["TextButton5_18"]["Position"] = UDim2.new(0, 2, 0, 96);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton5.UICorner
+LMG2L["UICorner_19"] = Instance.new("UICorner", LMG2L["TextButton5_18"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton5.LocalScript
+LMG2L["LocalScript_1a"] = Instance.new("LocalScript", LMG2L["TextButton5_18"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.ImageLabel
+LMG2L["ImageLabel_1b"] = Instance.new("ImageLabel", LMG2L["Page2_2"]);
+LMG2L["ImageLabel_1b"]["BorderSizePixel"] = 0;
+LMG2L["ImageLabel_1b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- LMG2L["ImageLabel_1b"]["ImageContent"] = ;
+LMG2L["ImageLabel_1b"]["Image"] = [[rbxassetid://127562270566776]];
+LMG2L["ImageLabel_1b"]["Size"] = UDim2.new(0, 68, 0, 60);
+LMG2L["ImageLabel_1b"]["Position"] = UDim2.new(0, -80, 0, 0);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.ImageLabel.LocalScript
+LMG2L["LocalScript_1c"] = Instance.new("LocalScript", LMG2L["ImageLabel_1b"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.ImageLabel.UICorner
+LMG2L["UICorner_1d"] = Instance.new("UICorner", LMG2L["ImageLabel_1b"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextLabel2
+LMG2L["TextLabel2_1e"] = Instance.new("TextLabel", LMG2L["Page2_2"]);
+LMG2L["TextLabel2_1e"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel2_1e"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["TextLabel2_1e"]["Size"] = UDim2.new(0, 382, 0, 10);
+LMG2L["TextLabel2_1e"]["Text"] = [[]];
+LMG2L["TextLabel2_1e"]["Name"] = [[TextLabel2]];
+LMG2L["TextLabel2_1e"]["Position"] = UDim2.new(0, 0, 0, 38);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextLabel2.UICorner
+LMG2L["UICorner_1f"] = Instance.new("UICorner", LMG2L["TextLabel2_1e"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextLabel
+LMG2L["TextLabel_20"] = Instance.new("TextLabel", LMG2L["Page2_2"]);
+LMG2L["TextLabel_20"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_20"]["TextSize"] = 24;
+LMG2L["TextLabel_20"]["BackgroundColor3"] = Color3.fromRGB(112, 0, 0);
+LMG2L["TextLabel_20"]["FontFace"] = Font.new([[rbxasset://fonts/families/LuckiestGuy.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextLabel_20"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_20"]["Size"] = UDim2.new(0, 370, 0, 36);
+LMG2L["TextLabel_20"]["Text"] = [[asdrc7 gui ]];
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextLabel.UICorner
+LMG2L["UICorner_21"] = Instance.new("UICorner", LMG2L["TextLabel_20"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton3
+LMG2L["TextButton3_22"] = Instance.new("TextButton", LMG2L["Page2_2"]);
+LMG2L["TextButton3_22"]["BorderSizePixel"] = 0;
+LMG2L["TextButton3_22"]["TextSize"] = 18;
+LMG2L["TextButton3_22"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton3_22"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton3_22"]["Size"] = UDim2.new(0, 90, 0, 30);
+LMG2L["TextButton3_22"]["Text"] = [[jumpScary]];
+LMG2L["TextButton3_22"]["Name"] = [[TextButton3]];
+LMG2L["TextButton3_22"]["Position"] = UDim2.new(0, 202, 0, 56);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton3.UICorner
+LMG2L["UICorner_23"] = Instance.new("UICorner", LMG2L["TextButton3_22"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton3.LocalScript
+LMG2L["LocalScript_24"] = Instance.new("LocalScript", LMG2L["TextButton3_22"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1
+LMG2L["Page1_25"] = Instance.new("Frame", LMG2L["ScreenGui_1"]);
+LMG2L["Page1_25"]["BorderSizePixel"] = 0;
+LMG2L["Page1_25"]["BackgroundColor3"] = Color3.fromRGB(112, 0, 0);
+LMG2L["Page1_25"]["Size"] = UDim2.new(0, 382, 0, 198);
+LMG2L["Page1_25"]["Position"] = UDim2.new(0, 222, 0, 82);
+LMG2L["Page1_25"]["Name"] = [[Page1]];
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.UICorner
+LMG2L["UICorner_26"] = Instance.new("UICorner", LMG2L["Page1_25"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.ImageLabel
+LMG2L["ImageLabel_27"] = Instance.new("ImageLabel", LMG2L["Page1_25"]);
+LMG2L["ImageLabel_27"]["BorderSizePixel"] = 0;
+LMG2L["ImageLabel_27"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- LMG2L["ImageLabel_27"]["ImageContent"] = ;
+LMG2L["ImageLabel_27"]["Image"] = [[rbxassetid://127562270566776]];
+LMG2L["ImageLabel_27"]["Size"] = UDim2.new(0, 68, 0, 60);
+LMG2L["ImageLabel_27"]["Position"] = UDim2.new(0, -80, 0, 0);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.ImageLabel.LocalScript
+LMG2L["LocalScript_28"] = Instance.new("LocalScript", LMG2L["ImageLabel_27"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.ImageLabel.UICorner
+LMG2L["UICorner_29"] = Instance.new("UICorner", LMG2L["ImageLabel_27"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextButton5
+LMG2L["TextButton5_2a"] = Instance.new("TextButton", LMG2L["Page1_25"]);
+LMG2L["TextButton5_2a"]["BorderSizePixel"] = 0;
+LMG2L["TextButton5_2a"]["TextSize"] = 24;
+LMG2L["TextButton5_2a"]["BackgroundColor3"] = Color3.fromRGB(236, 18, 18);
+LMG2L["TextButton5_2a"]["FontFace"] = Font.new([[rbxasset://fonts/families/PressStart2P.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton5_2a"]["Size"] = UDim2.new(0, 108, 0, 40);
+LMG2L["TextButton5_2a"]["Text"] = [[Open]];
+LMG2L["TextButton5_2a"]["Name"] = [[TextButton5]];
+LMG2L["TextButton5_2a"]["Position"] = UDim2.new(0, 134, 0, 84);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextButton5.UICorner
+LMG2L["UICorner_2b"] = Instance.new("UICorner", LMG2L["TextButton5_2a"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextButton5.LocalScript
+LMG2L["LocalScript_2c"] = Instance.new("LocalScript", LMG2L["TextButton5_2a"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextLabel
+LMG2L["TextLabel_2d"] = Instance.new("TextLabel", LMG2L["Page1_25"]);
+LMG2L["TextLabel_2d"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_2d"]["TextSize"] = 24;
+LMG2L["TextLabel_2d"]["BackgroundColor3"] = Color3.fromRGB(112, 0, 0);
+LMG2L["TextLabel_2d"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["TextLabel_2d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_2d"]["Size"] = UDim2.new(0, 380, 0, 38);
+LMG2L["TextLabel_2d"]["Text"] = [[اضغط لفتح الGui]];
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextLabel.UICorner
+LMG2L["UICorner_2e"] = Instance.new("UICorner", LMG2L["TextLabel_2d"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.LocalScript
+LMG2L["LocalScript_2f"] = Instance.new("LocalScript", LMG2L["Page1_25"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextLabel2
+LMG2L["TextLabel2_30"] = Instance.new("TextLabel", LMG2L["Page1_25"]);
+LMG2L["TextLabel2_30"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel2_30"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["TextLabel2_30"]["Size"] = UDim2.new(0, 382, 0, 10);
+LMG2L["TextLabel2_30"]["Text"] = [[]];
+LMG2L["TextLabel2_30"]["Name"] = [[TextLabel2]];
+LMG2L["TextLabel2_30"]["Position"] = UDim2.new(0, 0, 0, 38);
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextLabel2.UICorner
+LMG2L["UICorner_31"] = Instance.new("UICorner", LMG2L["TextLabel2_30"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.UIStroke
+LMG2L["UIStroke_32"] = Instance.new("UIStroke", LMG2L["Page1_25"]);
+
+
+
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton7.LocalScript
+local function C_5()
+	local script = LMG2L["LocalScript_5"];
+	-- Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-29 15:25:46	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.001120 seconds	
+	
+	local Sound_upvr = Instance.new("Sound", workspace)	
+	Sound_upvr.SoundId = "rbxassetid://84690995964261"	
+	Sound_upvr.Volume = 10	
+	Sound_upvr.Pitch = 0.1	
+	Sound_upvr.Name = "MySound2"	
+	script.Parent.MouseButton1Click:Connect(function() -- Line 8	
+		--[[ Upvalues[1]:	
+			[1]: Sound_upvr (readonly)	
+		]]	
+		if not Sound_upvr.IsPlaying then	
+			Sound_upvr:Play()	
+		end	
+	end)	
+	
+end;
+task.spawn(C_5);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.LocalScript
+local function C_6()
+	local script = LMG2L["LocalScript_6"];
+	-- Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-15 23:58:06	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.001222 seconds	
+	
+	local Parent_upvr = script.Parent	
+	local var2_upvw = false	
+	local var3_upvw	
+	local var4_upvw	
+	local var5_upvw	
+	local TweenService_upvr = game:GetService("TweenService")	
+	local function updateInput_upvr(arg1) -- Line 11, Named "updateInput"	
+		--[[ Upvalues[5]:	
+			[1]: var2_upvw (read and write)	
+			[2]: var3_upvw (read and write)	
+			[3]: var4_upvw (read and write)	
+			[4]: TweenService_upvr (readonly)	
+			[5]: Parent_upvr (readonly)	
+		]]	
+		if var2_upvw then	
+			local var7 = arg1.Position - var3_upvw	
+			TweenService_upvr:Create(Parent_upvr, TweenInfo.new(0.6, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {	
+				Position = UDim2.new(var4_upvw.X.Scale, var4_upvw.X.Offset + var7.X, var4_upvw.Y.Scale, var4_upvw.Y.Offset + var7.Y);	
+			}):Play()	
+		end	
+	end	
+	Parent_upvr.InputBegan:Connect(function(arg1) -- Line 27	
+		--[[ Upvalues[4]:	
+			[1]: var2_upvw (read and write)	
+			[2]: var3_upvw (read and write)	
+			[3]: var4_upvw (read and write)	
+			[4]: Parent_upvr (readonly)	
+		]]	
+		if arg1.UserInputType == Enum.UserInputType.MouseButton1 or arg1.UserInputType == Enum.UserInputType.Touch then	
+			var2_upvw = true	
+			var3_upvw = arg1.Position	
+			var4_upvw = Parent_upvr.Position	
+			arg1.Changed:Connect(function() -- Line 33	
+				--[[ Upvalues[2]:	
+					[1]: arg1 (readonly)	
+					[2]: var2_upvw (copied, read and write)	
+				]]	
+				if arg1.UserInputState == Enum.UserInputState.End then	
+					var2_upvw = false	
+				end	
+			end)	
+		end	
+	end)	
+	Parent_upvr.InputChanged:Connect(function(arg1) -- Line 41	
+		--[[ Upvalues[1]:	
+			[1]: var5_upvw (read and write)	
+		]]	
+		if arg1.UserInputType == Enum.UserInputType.MouseMovement or arg1.UserInputType == Enum.UserInputType.Touch then	
+			var5_upvw = arg1	
+		end	
+	end)	
+	game:GetService("UserInputService").InputChanged:Connect(function(arg1) -- Line 47	
+		--[[ Upvalues[2]:	
+			[1]: var5_upvw (read and write)	
+			[2]: updateInput_upvr (readonly)	
+		]]	
+		if arg1 == var5_upvw then	
+			updateInput_upvr(arg1)	
+		end	
+	end)	
+	
+end;
+task.spawn(C_6);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton2.LocalScript
+local function C_9()
+	local script = LMG2L["LocalScript_9"];
+	-- Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-15 23:59:00	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.000934 seconds	
+	
+	script.Parent.MouseButton1Click:Connect(function() -- Line 3	
+		for _, v in pairs(workspace:GetDescendants()) do	
+			if v:IsA("BasePart") and not v:IsDescendantOf(game.Players) then	
+				for _, v_2 in pairs({"Front", "Back", "Left", "Right", "Top", "Bottom"}) do	
+					local Decal = Instance.new("Decal", v)	
+					Decal.Face = v_2	
+					Decal.Texture = "rbxassetid://100551000710010"	
+				end	
+			end	
+		end	
+	end)	
+	
+end;
+task.spawn(C_9);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton8.LocalScript
+local function C_c()
+	local script = LMG2L["LocalScript_c"];
+	-- Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-29 14:45:51	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.004799 seconds	
+	
+	local tbl_upvr = {"rbxassetid://72714423508402", "rbxassetid://72714423508402", "rbxassetid://72714423508402"}	
+	local function createEmitterOnSurface_upvr(arg1, arg2, arg3) -- Line 14, Named "createEmitterOnSurface"	
+		local ParticleEmitter = Instance.new("ParticleEmitter")	
+		ParticleEmitter.Texture = arg3	
+		ParticleEmitter.Rate = 20	
+		ParticleEmitter.Lifetime = NumberRange.new(1, 2)	
+		ParticleEmitter.Speed = NumberRange.new(2, 5)	
+		ParticleEmitter.Rotation = NumberRange.new(0, 360)	
+		ParticleEmitter.RotSpeed = NumberRange.new(-180, 180)	
+		ParticleEmitter.Parent = arg1	
+		ParticleEmitter.EmissionDirection = Enum.NormalId[arg2]	
+		return ParticleEmitter	
+	end	
+	local Players_upvr = game:GetService("Players")	
+	script.Parent.MouseButton1Click:Connect(function() -- Line 30	
+		--[[ Upvalues[3]:	
+			[1]: Players_upvr (readonly)	
+			[2]: tbl_upvr (readonly)	
+			[3]: createEmitterOnSurface_upvr (readonly)	
+		]]	
+		for _, v in pairs(Players_upvr:GetPlayers()) do	
+			local Character = v.Character	
+			if Character then	
+				local const_number = 1	
+				for _, v_2 in pairs(Character:GetChildren()) do	
+					if v_2:IsA("BasePart") then	
+						for _, v_3 in pairs({"Front", "Back", "Left", "Right", "Top", "Bottom"}) do	
+							createEmitterOnSurface_upvr(v_2, v_3, tbl_upvr[const_number])	
+							if #tbl_upvr < const_number + 1 then	
+							end	
+						end	
+					end	
+				end	
+			end	
+		end	
+	end)	
+	
+end;
+task.spawn(C_c);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton.LocalScript
+local function C_f()
+	local script = LMG2L["LocalScript_f"];
+	--  sky Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-15 23:58:37	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.000846 seconds	
+	
+	script.Parent.MouseButton1Click:Connect(function() -- Line 3	
+		for _, v in pairs(game.Lighting:GetChildren()) do	
+			if v:IsA("Sky") then	
+				v:Destroy()	
+			end	
+		end	
+		local Sky = Instance.new("Sky", game.Lighting)	
+		Sky.SkyboxBk = "rbxassetid://100551000710010"	
+		Sky.SkyboxDn = "rbxassetid://100551000710010"	
+		Sky.SkyboxFt = "rbxassetid://100551000710010"	
+		Sky.SkyboxLf = "rbxassetid://100551000710010"	
+		Sky.SkyboxRt = "rbxassetid://100551000710010"	
+		Sky.SkyboxUp = "rbxassetid://100551000710010"	
+		game.Lighting.TimeOfDay = "12:00:00"	
+	end)	
+	
+end;
+task.spawn(C_f);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton4.LocalScript
+local function C_13()
+	local script = LMG2L["LocalScript_13"];
+	-- Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-16 00:00:07	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.000416 seconds	
+	
+	local function _(arg1) -- Line 3, Named "classicMsg"	
+		local Message = Instance.new("Message", workspace)	
+		Message.Text = arg1	
+		wait(4)	
+		Message:Destroy()	
+	end	
+	script.Parent.MouseButton1Click:Connect(function() -- Line 10	
+		local Message_2 = Instance.new("Message", workspace)	
+		Message_2.Text = "Got Hacked By asdrc7!"	
+		wait(4)	
+		Message_2:Destroy()	
+	end)	
+	
+end;
+task.spawn(C_13);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton6.LocalScript
+local function C_17()
+	local script = LMG2L["LocalScript_17"];
+	-- Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-29 14:46:54	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.002491 seconds	
+	
+	local function _() -- Line 7, Named "getRandomColor"	
+		return Color3.new(math.random(), math.random(), math.random())	
+	end	
+	local var1_upvw = false	
+	local Lighting_upvr = game:GetService("Lighting")	
+	local var3_upvw	
+	local function startColorFlood_upvr() -- Line 11, Named "startColorFlood"	
+		--[[ Upvalues[3]:	
+			[1]: var1_upvw (read and write)	
+			[2]: Lighting_upvr (readonly)	
+			[3]: var3_upvw (read and write)	
+		]]	
+		if var1_upvw then	
+		else	
+			var1_upvw = true	
+			Lighting_upvr.FogStart = 0	
+			Lighting_upvr.FogEnd = 10	
+			local ColorCorrection = Lighting_upvr:FindFirstChild("ColorCorrection")	
+			if not ColorCorrection then	
+				ColorCorrection = Instance.new("ColorCorrectionEffect")	
+			end	
+			var3_upvw = ColorCorrection	
+			var3_upvw.Name = "ColorCorrection"	
+			var3_upvw.Parent = Lighting_upvr	
+			var3_upvw.Enabled = true	
+			while var1_upvw do	
+				local Color3_new_result1 = Color3.new(math.random(), math.random(), math.random())	
+				Lighting_upvr.FogColor = Color3_new_result1	
+				var3_upvw.TintColor = Color3_new_result1	
+				wait(1)	
+			end	
+		end	
+	end	
+	script.Parent.MouseButton1Click:Connect(function() -- Line 33	
+		--[[ Upvalues[1]:	
+			[1]: startColorFlood_upvr (readonly)	
+		]]	
+		startColorFlood_upvr()	
+	end)	
+	
+end;
+task.spawn(C_17);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton5.LocalScript
+local function C_1a()
+	local script = LMG2L["LocalScript_1a"];
+	-- Decompiler will be improved VERY SOON!	
+	-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)	
+	-- Decompiled on 2025-11-15 23:59:45	
+	-- Luau version 6, Types version 3	
+	-- Time taken: 0.000496 seconds	
+	
+	script.Parent.MouseButton1Click:Connect(function() -- Line 3	
+		for _, v in pairs(game.Players:GetPlayers()) do	
+			local class_PlayerGui = v:FindFirstChildOfClass("PlayerGui")	
+			if class_PlayerGui and not class_PlayerGui:FindFirstChild("ClassicHint") then	
+				local Hint = Instance.new("Hint")	
+				Hint.Name = "ClassicHint"	
+				Hint.Text = "asdrc7 Join Today!"	
+				Hint.Parent = class_PlayerGui	
+			end	
+		end	
+	end)	
+	
+end;
+task.spawn(C_1a);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.ImageLabel.LocalScript
+local function C_1c()
+	local script = LMG2L["LocalScript_1c"];
+	while true do	
+	    script.Parent.Rotation = script.Parent.Rotation + 200 * wait(0.01)	
+	end	
+end;
+task.spawn(C_1c);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page2.TextButton3.LocalScript
+local function C_24()
+	local script = LMG2L["LocalScript_24"];
+	script.Parent.MouseButton1Click:Connect(function()	
+	local Players = game:GetService("Players")	
+	local JUMPSCARE_IMAGE_ID = "rbxassetid://131619645933622"	
+	local JUMPSCARE_SOUND_ID = "rbxassetid://6129291390"	
+	local DURATION_SECONDS = 9	
+	
+	local function activateJumpscare(player)	
+	    if player.PlayerGui and not player.PlayerGui:FindFirstChild("Screamer") then	
+	        	
+	        local newGui = Instance.new("ScreenGui")	
+	        newGui.Name = "Screamer"	
+	        newGui.Parent = player.PlayerGui	
+	        	
+	        local newImage = Instance.new("ImageLabel", newGui)	
+	        newImage.Image = JUMPSCARE_IMAGE_ID	
+	        newImage.Size = UDim2.new(1, 0, 1, 0)	
+	        newImage.BackgroundTransparency = 1	
+	        	
+	        local s = Instance.new("Sound", newGui)	
+	        s.SoundId = JUMPSCARE_SOUND_ID	
+	        s.Volume = 99999999999999999999999999999999999999999999	
+	        s.Looped = true	
+	        s:Play()	
+	        	
+	        task.delay(DURATION_SECONDS, function()	
+	            if newGui and newGui.Parent then	
+	                newGui:Destroy()	
+	            end	
+	        end)	
+	    end	
+	end	
+	
+	local function handlePlayerAdded(player)	
+	    task.spawn(activateJumpscare, player)	
+	end	
+	
+	for _, player in pairs(Players:GetPlayers()) do	
+	    task.spawn(activateJumpscare, player)	
+	end	
+	
+	Players.PlayerAdded:Connect(handlePlayerAdded)	
+	end)	
+end;
+task.spawn(C_24);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.ImageLabel.LocalScript
+local function C_28()
+	local script = LMG2L["LocalScript_28"];
+	while true do	
+	    script.Parent.Rotation = script.Parent.Rotation + 200 * wait(0.01)	
+	end	
+end;
+task.spawn(C_28);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.TextButton5.LocalScript
+local function C_2c()
+	local script = LMG2L["LocalScript_2c"];
+	local button = script.Parent	
+	local screenGui = button.Parent.Parent	
+	
+	local page1 = screenGui:FindFirstChild("Page1")	
+	local page2 = screenGui:FindFirstChild("Page2")	
+	
+	button.MouseButton1Click:Connect(function()	
+	    if page1 and page2 then	
+	        page2.Visible = true	
+	        page1.Visible = false	
+	    end	
+	end)	
+end;
+task.spawn(C_2c);
+-- Players.asdrc750.PlayerGui.ScreenGui.Page1.LocalScript
+local function C_2f()
+	local script = LMG2L["LocalScript_2f"];
+	
+end;
+task.spawn(C_2f);
+
+return LMG2L["ScreenGui_1"], require;
